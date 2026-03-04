@@ -32,7 +32,8 @@ model User {
 model Post {
   id Int @id @default(autoincrement())
   title String
-  subtitle String
+  body String
+  subtitle String?
   userId Int @map("user_id")
   user User @relation(fields: [userId], references: [id])
 
